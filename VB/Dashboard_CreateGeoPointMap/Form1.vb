@@ -13,7 +13,7 @@ Namespace Dashboard_CreateGeoPointMap
 			Dim dashboard As New Dashboard()
 			Dim dataSource As New DashboardSqlDataSource()
 			Dim sqlQuery As New CustomSqlQuery("Cities", "select * from Cities")
-			dataSource.ConnectionParameters = New Access97ConnectionParameters("..\..\Data\Cities.mdb", "", "")
+			dataSource.ConnectionParameters = New SQLiteConnectionParameters("..\..\Data\Cities.db", "")
 			dataSource.Queries.Add(sqlQuery)
 
 			Dim geopointMap As New GeoPointMapDashboardItem()
