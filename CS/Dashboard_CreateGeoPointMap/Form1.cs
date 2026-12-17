@@ -12,7 +12,7 @@ namespace Dashboard_CreateGeoPointMap {
             DashboardSqlDataSource dataSource = new DashboardSqlDataSource();
             CustomSqlQuery sqlQuery = new CustomSqlQuery("Cities", "select * from Cities");
             dataSource.ConnectionParameters = 
-                new Access97ConnectionParameters(@"..\..\Data\Cities.mdb", "", "");
+                new SQLiteConnectionParameters(@"..\..\Data\Cities.db", "");
             dataSource.Queries.Add(sqlQuery);
 
             GeoPointMapDashboardItem geopointMap = new GeoPointMapDashboardItem();
